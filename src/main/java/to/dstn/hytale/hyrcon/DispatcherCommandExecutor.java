@@ -127,6 +127,11 @@ public final class DispatcherCommandExecutor implements CommandExecutor {
         }
 
         @Override
+        public String getUsername() {
+            return delegate.getUsername();
+        }
+
+        @Override
         public UUID getUuid() {
             return delegate.getUuid();
         }
